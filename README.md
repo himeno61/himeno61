@@ -4,12 +4,11 @@ Welcome to my GitHub profile!
 
 ## About Me
 
-I'm a passionate developer interested in web technologies, design, and building cool things. I love working with React, JavaScript, and open source.
+I'm a passionate developer interested in web technologies, design, and building cool things.
 
 ## Skills
-
 - JavaScript / TypeScript
-- HTML & CSS
+- Python
 - React
 - Node.js
 - Java
